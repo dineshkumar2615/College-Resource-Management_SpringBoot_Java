@@ -1,0 +1,49 @@
+# ========================
+# Node.js / Frontend
+# ========================
+client/node_modules/
+client/dist/
+client/.env
+client/.env.local
+client/.env.production
+
+# ========================
+# Java / Maven / Spring Boot
+# ========================
+server-java/target/
+server-java/*.log
+server-java/build.log
+server-java/run.log
+server-java/start.log
+*.class
+*.jar
+*.war
+*.ear
+
+# NEVER commit real credentials
+# server-java/src/main/resources/application.properties
+# (Uncomment the above line if you use a separate application-local.properties)
+
+# ========================
+# IDE / OS Files
+# ========================
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
+
+# ========================
+# Zip files
+# ========================
+*.zip
